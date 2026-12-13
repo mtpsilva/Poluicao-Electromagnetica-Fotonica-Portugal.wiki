@@ -31,19 +31,6 @@ Read the "How to Proceed" section below to learn how to proceed before calling t
 
    This repository is intended to provide useful easy-to-understand information, "for dummies", related to gadgets, devices, electronics in general, and their abusive usage to the point of causing harm to a person or living being, for instance, attacking with some type electromagnetic coronal detonation with intent to produce faint light or even sound noise and effects to scare or threaten someone.
 
-   This repository focuses on the following conventional medical diagnostics:
-
-Skin-related illnesses* such as psoriasis, chilblains, herpes
-Hair and beard "illnesses" such as "gray hair", and hair loss
-all illnesses related to the neurobiology of a person where it is included the fields of psychology and psychiatry such as "Depression", Schizophrenia, Psychosis, Parkinson's, Alzheimer
-All types of cancer diagnosis
-All types of [neuromuscular illnesses](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Neuromuscular-%5C-Neuromotor-Interference-and-Aggression) such as sclerosis
-All medical diagnoses related to the "5 senses" such as vision, hearing, touch, and taste
-All types of [sensory overload, interference, and manipulation](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Neuro-Sensory-interference-and-Aggression)
-A.D.H.D. is a sensory overload type of wireless aggression in a continued manner
-[Sleep unbalances and disorders](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Tinnitus-and-Insomnias)
-Circadian Rhtyms unbalances and disorders
-
 # 🔸The Problem
 "...in the United States, 40,000 women die from breast cancer each year.... "
 
@@ -58,16 +45,17 @@ Circadian Rhtyms unbalances and disorders
 Wireless aggression defines an act of aggression at a distance, most of the time invisible to the human eye, that is able to cause some kind and type of biological damage to one's health. These aggressions can occur naturally, without human action, the result of Nature's natural activity, this means there's no human intent to cause harm or crime, or it can be planned and executed with criminous intent and to cause harm and even death.
 
 # 🔸Energy, Frequency & Vibration
-[Electricity & Magnetism](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Electricity-&-Magnetism)
-[Phonotics](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/)
+- [Electricity & Magnetism](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Electricity-&-Magnetism)
+- [Phonotics](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/)
+
 # 🔸 What are the Sensors of the Human Body?
    Humans have 5 main senses: vision, hearing, smell, touch, and taste. Our sensors include the eyes, ears, nose, skin, and tongue. Additional sensors include temperature sensors, body position sensors, balance sensors, and blood acidity sensors. [Continue reading](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-are-the-sensors-of-the-human-body%3F)
 
-[What is a Sensory Overload in a Person ?](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-is-a-Sensory-Overload-in-a-Person)
-[What is sensory wireless aggression at a distance ?](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-is-Sensory-Wireless-Aggression-at-a-Distance)
-[what is wireless Electronic Harassment: of a person ?](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-is-Wireless-Electronic-Harassment:-of-a-Person)
-[what is wireless Sensory Substitution in a person ?](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-is-Wireless-Sensory-Substitution-in-a-Person)
-[what is Sensory Manipulation through Technology ?](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-is-Sensory-Manipulation-Through-Technology)
+- [What is a Sensory Overload in a Person ?](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-is-a-Sensory-Overload-in-a-Person)
+- [What is sensory wireless aggression at a distance ?](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-is-Sensory-Wireless-Aggression-at-a-Distance)
+- [what is wireless Electronic Harassment: of a person ?](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-is-Wireless-Electronic-Harassment:-of-a-Person)
+- [what is wireless Sensory Substitution in a person ?](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-is-Wireless-Sensory-Substitution-in-a-Person)
+- [what is Sensory Manipulation through Technology ?](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-is-Sensory-Manipulation-Through-Technology)
 
 # 🔸 How Can Earth's Natural Wireless Aggressions be Detected
 On the 1st and 2nd of September 1859, one of the largest geomagnetic storms (as recorded by ground-based [magnetometers](https://en.m.wikipedia.org/wiki/Magnetometer)) occurred.[[6]](https://en.m.wikipedia.org/wiki/Carrington_Event#cite_note-6) Estimates of the storm strength ([Dst](https://en.m.wikipedia.org/wiki/Disturbance_storm_time_index)) range from −0.80 to −1.75 [μT](https://en.m.wikipedia.org/wiki/Microtesla).[[7]](https://en.m.wikipedia.org/wiki/Carrington_Event#cite_note-7). The geomagnetic storm was associated with a very bright [solar flare](https://en.m.wikipedia.org/wiki/Solar_flare) on 1 September 1859. It was observed and recorded independently by British astronomers [Richard Carrington](https://en.m.wikipedia.org/wiki/Richard_Christopher_Carrington) and [Richard Hodgson](https://en.m.wikipedia.org/wiki/Richard_Hodgson_(publisher))—the first records of a solar flare. A geomagnetic storm of this magnitude occurring today has the potential to cause widespread electrical disruptions, [blackouts](https://en.m.wikipedia.org/wiki/Power_outage) and damage due to extended cuts of the [electrical power grid](https://en.m.wikipedia.org/wiki/Electrical_power_grid).[[3]](https://en.m.wikipedia.org/wiki/Carrington_Event#cite_note-Lloyds-AER-2013-NA-risk-3)[[4]](https://en.m.wikipedia.org/wiki/Carrington_Event#cite_note-4)[[5]](https://en.m.wikipedia.org/wiki/Carrington_Event#cite_note-Phillips-2014-07-23-supstrm-5)
