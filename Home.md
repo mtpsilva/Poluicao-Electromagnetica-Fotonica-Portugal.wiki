@@ -15,7 +15,7 @@
   
 <div align="right">
     <img height="25" src="https://github.com/aeonSolutions/aeonSolutions/blob/main/media/language-icon.png"> 
- <a href="https://github-com.translate.goog/mtpsilva/Poluicao-Electromagnetica-Fotonica-Portugal?_x_tr_sl=pt&_x_tr_tl=en&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a> <br>
+ <a href="https://github-com.translate.goog/mtpsilva/Poluicao-Electromagnetica-Fotonica-Portugal/wiki?_x_tr_sl=pt-PT&_x_tr_tl=en&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a> <br>
 <sup> Last update 13-12-2026 </sup>
 </div>
 
