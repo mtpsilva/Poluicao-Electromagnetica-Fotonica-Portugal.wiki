@@ -139,10 +139,8 @@ What to do and react in case of a wireless aggression
 To continue reading, [click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Where-to-Complaint,-Where-&-How-to-Report).
 
 ## useful links
-Legality and Regulations in Portugal
-https://www.anacom.pt/render.jsp?categoryId=347117
-Sociedade Portuguesa de Proteção Contra Radiações (SPPCR)
-https://www.sppcr.pt/
+- [Legality and Regulations in Portugal](https://www.anacom.pt/render.jsp?categoryId=347117)
+- [Sociedade Portuguesa de Proteção Contra Radiações (SPPCR)](https://www.sppcr.pt/)
 
 
 # 🔸 Medicine
@@ -172,9 +170,9 @@ View a list of publications related to radiation and vibration interference and 
 
 
 # Other useful information:
-[Modelling of a Human Body's Electromagnetism](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Modelling-of-a-Human-Body's-Electromagnetism)
-[Muscle electrostimulation: effects and frequency types](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Muscle-electrostimulation:-effects-and-frequency-types)
-[Wireless Aggression from Corona Discharge](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Wireless-Aggression-from-Corona-Discharge)
+- [Modelling of a Human Body's Electromagnetism](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Modelling-of-a-Human-Body's-Electromagnetism)
+- [Muscle electrostimulation: effects and frequency types](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Muscle-electrostimulation:-effects-and-frequency-types)
+- [Wireless Aggression from Corona Discharge](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Wireless-Aggression-from-Corona-Discharge)
 
 ## Useful Websites
 List of related and useful websites. [Click here to open.](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Useful-Websites)
