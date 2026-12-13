@@ -73,49 +73,6 @@ Digital Twins & Software to Model EM Radiation
    Modeling a digital twin of a human body involves creating a highly detailed virtual representation that mimics the physiological and anatomical characteristics of a real person. This technology holds promise for advancements in personalized medicine, healthcare, and research. However, when it comes to simulating the effects of electromagnetic (EM) radiation, several dangers and ethical concerns need to be addressed...
 [Continue here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Software-to-model-EM-Radiation)
 
-# 🔸 Preventive Mindset
-⚠️ Safety Usage of the Smart Devices Provided ⚠️
-   The smart safety & health devices available on this repository, are open hardware, meaning anyone can use them royalty-free, and are suited for the kind of wireless aggression that behaves like ripples in a pond. For instance Wireless electromagnetic radios, including those found on smartphones, tablets, WIFI routers at home, and many more. (except those with directional beam forming technologies). This type of aggression has the characteristic to happen only during short periods of time, in the order of milliseconds or less regardless of electromagnetic radiation conditions and threshold limits of wireless networks.
-
-Open Hardware Devices
-   To facilitate the deployment of open smart devices capable of measuring "electromagnetic activity" in the surrounding environment, indoors or outdoors, this repository includes the KiCad project files to expedite prototyping by DIY hobbyists and Makers. There's also the option to buy at a reduced, fair price on my [tindie.com store](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/tindie.com/stores/aeonlabs/) price starts at around 50 eur. To view a list of open hardware electronics, cost-free, and available for anyone to download and use on their projects, [click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health)
-
-To read more about the Safety Usage of the Smart Devices Provided on this repository [click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Safety-usage-of-the-smart-devices-provided)
-
-Commercial Health-related wearables, Gear and Clothing
-   On the following link is a list of commercial wearables, Gear, and Clothing I personally tested and used, [click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Commercial-Health%E2%80%90related-wearables,-Gear-and-Clothing) to open it.
-
-# 🔸 When Someone is Involved in Some Kind of Aggression at a Distance
-   Wireless, invisible aggressions are hard to detect, simply because they happen in milliseconds and at the speed of light. On top of that, the ubiquity and availability of electronic devices means an aggressor is able to set up an attack in so many different ways that it is even harder to detect it.
-
-Wireless invisible aggressions' main target is the neurobiology in a person's body. The fast and easier targets are the sensing ability, for instance, listening \ hearing, seeing, feeling touching, and smelling. The wireless aggressions that mimic natural patterns, frequencies, vibrations, and radiation are the ones used to deceive and steal someone. For instance, natural nature sounds such as water in a river, artificial sun rays from a hot summer day, and many more.
-
-In a simplistic way, whenever someone denies or refuses to talk about any type of distant neurosensory aggression it is because... [continue reading here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/When-someone-is-involved-in-some-kind-of-EMF...)...
-
-Visual Signs of a Wireless Invisible Aggression
-[continue reading here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Visual-Signs--of-a-Wireless-Invisible-Aggression)
-
-Known Symptoms of Wireless Aggression
-   The omnipresence of electrical appliances in our daily lives is a cause for concern. To date, no scientific study has succeeded in demonstrating the harmfulness of non-ionizing electromagnetic fields. Because of the nature of all these wireless* aggressions happening in milliseconds, most invisible to the human eye, to this date some studies where only been able to uncover statistical correlations but fail to explain the causal link. When in doubt, the precautionary principle is applied....
-[Continue reading](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Known-Symptoms-of-Wireless-Aggression)...
-
-
-# 🔸How to Proceed in the Case of an Aggression
-   If you are certain some kind of wireless aggression causes your health-related problem, the first thing you need to do is to seek a wireless communications expert or engineer and ask him/her to audit your home, workplace (or another place you find it to be the root cause) to setup measurement devices (more than 2), for electromagnetic radiation detection (or other, for instance, photonics, also known as lasers) and do active monitoring 24/7. The monitoring setup needs to be able to do sensor data measurement uploads to an experimental data repository ([read more here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/The-minimum-requirement-of-having-a-data-repository) ). At the same time is a mandatory requirement to notify authorities and include the web address link where sensor data is being uploaded and stored.
-
-⚠️ Only after you have the data measurements is advised to go to a conventional medical doctor/medicine. On the following link is a list of commercial wearables, Gear, and Clothing I personally tested and used, [click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Commercial-Health%E2%80%90related-wearables,-Gear-and-Clothing) to open it.
-⚠️ In case of imminent danger the first thing to do is to comment, make a photo/video, and publish it online, publicly accessible, where your network and friends is able to see and help you and also for automated systems and algorithms to detect and take action. When publishing a photo, [make sure to label it](https://en.wikipedia.org/wiki/Labeled_data) to highlight affected areas or spots where the aggression and damage occurred.
-
-What to do and react in case of a wireless aggression
-   When the wireless aggression is electromagnetic in nature, there's the tendency to be still and not move. This reaction is one of fear and ignorance and it will cause more harm than good. It is important to react immediately and move to a different location, preferably one where the power and intensity of the radiation are much lower or absent...
-
-[Continue reading here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-to-do-and-react-in-case-of-a-wireless-aggression)
-
-
-# 🔸 Where to Complaint, Where & How to Report
-   Reporting mechanisms vary from one country to another. In Member States which do not have a dedicated online option in place, you are advised to go to your local police station to complain. In 2024, due to the nature of this type of attack and aggression, it is not advisable to complain to the local police, simply because they are not trained and prepared to receive this type of "bio-terrorism" complaint. When possible ALWAYS use the online complaint forms.
-
-To continue reading, [click here](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Where-to-Complaint,-Where-&-How-to-Report).
 
 ## useful links
 - [Legality and Regulations in Portugal](https://www.anacom.pt/render.jsp?categoryId=347117)
